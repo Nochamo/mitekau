@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T06:19:57.470693+00:00",
+  "generatedAt": "2026-12-15T04:56:07.079407+00:00",
   "comparison": {
     "4h": {
       "status": "INSUFFICIENT_HISTORY",
       "snapshotAt": null
     },
     "24h": {
-      "status": "INSUFFICIENT_HISTORY",
-      "snapshotAt": null
+      "status": "OK",
+      "snapshotAt": "2026-12-14T06:19:57.470693+00:00"
     }
   },
   "rules": {
