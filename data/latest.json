@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "Rakuten Ichiba Item Ranking API 2022-06-01",
-  "fetchedAt": "2026-12-18T20:27:22.279087+00:00",
+  "fetchedAt": "2026-12-19T04:55:33.532801+00:00",
   "lastBuildDate": "Fri, 18 Dec 2026 00:00:00 +0900",
-  "count": 29,
+  "count": 30,
   "items": [
     {
       "itemCode": "okayamatoyrex:10000634",
@@ -173,6 +173,16 @@
       "reviewAverage": "4.75",
       "reviewCount": 946,
       "itemUrl": "https://item.rakuten.co.jp/pricon/k_jj_oa90z0_02_h/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "dtc:13146629",
+      "rank": 13,
+      "itemName": "ソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B01][ゲーム機本体]※12/18以降順次発送予定 [振込不可] [代引不可]",
+      "itemPrice": "55000",
+      "reviewAverage": "4.58",
+      "reviewCount": 12,
+      "itemUrl": "https://item.rakuten.co.jp/dtc/4948872417419/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
       "affiliateUrl": ""
     },
     {
