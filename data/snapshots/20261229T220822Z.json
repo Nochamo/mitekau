@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "source": "Rakuten Ichiba Item Ranking API 2022-06-01",
+  "fetchedAt": "2026-12-29T22:08:22.967583+00:00",
+  "lastBuildDate": "Tue, 29 Dec 2026 00:00:00 +0900",
+  "count": 30,
+  "items": [
+    {
+      "itemCode": "otsuyocontactlens:10000008",
+      "rank": 30,
+      "itemName": "ボシュロム　メダリスト ワンデープラス　1箱30枚入 6箱　処方箋不要（90枚パック×2箱セットと同じ数量）",
+      "itemPrice": "5704",
+      "reviewAverage": "4.66",
+      "reviewCount": 15778,
+      "itemUrl": "https://item.rakuten.co.jp/otsuyocontactlens/medalist_1day_plus_a2/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "pricon:10003151",
+      "rank": 29,
+      "itemName": "コンタクトレンズ ワンデー コンタクト ｜ ワンデーアキュビュー オアシス 90枚パック 2箱セット 1日使い捨て コンタクト （コンタクト ワンデー / アキュビュー / オアシス / ジョンソン&ジョンソン / クリアレンズ 1day）",
+      "itemPrice": "14790",
+      "reviewAverage": "4.75",
+      "reviewCount": 959,
+      "itemUrl": "https://item.rakuten.co.jp/pricon/k_jj_oa90z0_02_h/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "tential:10000330",
+      "rank": 28,
+      "itemName": "【TENTIAL 公式】リカバリーウェア BAKUNE スウェット パジャマ メンズ レディース 疲労回復パジャマ バクネ トップス ボトムス 上下セット 長袖 男性 女性 テンシャル バクネ ルームウェア冬 部屋着 健康 プレゼント ギフト 一般医療機器 血行促進 ばくね リカバリーウエア",
+      "itemPrice": "13420",
+      "reviewAverage": "4.58",
+      "reviewCount": 3620,
+      "itemUrl": "https://item.rakuten.co.jp/tential/bakune-sweat-m_25fw/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "queeneyes:10000234",
+      "rank": 27,
+      "itemName": "【限定カラー】【クーポン利用で20%OFF】【シリコン素材】 回らない水光 カラコン エバーカラー ワンデー ナチュラル (1箱20枚入り)( 水光レンズ 回らない 軸固定 シリコーン素材 度あり 度なし 1day エバーカラーワンデー エバカラ パールベージュ など )【新木優子】",
+      "itemPrice": "2640",
+      "reviewAverage": "4.37",
+      "reviewCount": 40300,
+      "itemUrl": "https://item.rakuten.co.jp/queeneyes/evercolor_natural/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kanidokoro:10002273",
+      "rank": 26,
+      "itemName": "【かに福袋】最大13,600円以上お得♪ 生・ボイル・タラバガニから選べるカニしゃぶ 剥き身 生ずわい蟹 ボイルかに 抽選 ガチャ くじ引き",
+      "itemPrice": "9999",
+      "reviewAverage": "4.36",
+      "reviewCount": 27002,
+      "itemUrl": "https://item.rakuten.co.jp/kanidokoro/628/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "wwpc:10064892",
+      "rank": 25,
+      "itemName": "ロイヤルカナン 猫用 ユリナリー S／O オルファクトリー ライト(フィッシュテイスト)(4kg)【ロイヤルカナン療法食】",
+      "itemPrice": "9198",
+      "reviewAverage": "4.66",
+      "reviewCount": 2973,
+      "itemUrl": "https://item.rakuten.co.jp/wwpc/3182550901215/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kouragumi:10001906",
+      "rank": 24,
+      "itemName": "年内間に合う！12/30/14時まで★よりどり2個で55%OFFクーポンあり！お刺身OK！生ずわいがに プレミアム太脚 ポーション500g ギフト プレゼント 【P半】",
+      "itemPrice": "9980",
+      "reviewAverage": "4.5",
+      "reviewCount": 107,
+      "itemUrl": "https://item.rakuten.co.jp/kouragumi/111206/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "zoff:10004562",
+      "rank": 23,
+      "itemName": "|【Zoff 福袋2027 】〈27年1月中旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+      "itemPrice": "6600",
+      "reviewAverage": "4.26",
+      "reviewCount": 1227,
+      "itemUrl": "https://item.rakuten.co.jp/zoff/lucky_bag_ec/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "forc-wear:10001280",
+      "rank": 22,
+      "itemName": "選べる 福袋 2027 4点セット 最大78％OFF 送料無料 数量限定 レディース サスティナブル エコ 26A/W 秋 冬 M/L/LLサイズ for/c フォーシー 楽天room コート トップス パンツ スカート ニット ワンピース",
+      "itemPrice": "11000",
+      "reviewAverage": "0.0",
+      "reviewCount": 0,
+      "itemUrl": "https://item.rakuten.co.jp/forc-wear/90022002-27/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "darkangel:10034443",
+      "rank": 21,
+      "itemName": "【特別価格:3,980円→1,990円！】【楽天一位】裏起毛 パンツ レディース ワイドパンツ 冬 暖かい あったか 暖パン 防寒 イージーパンツ ストレッチ きれいめ 美脚 体型カバー ゆったり 選べる丈 低身長 高身長 大きいサイズ ピンタック コーデュロイ ニットデニム 元祖裏起毛",
+      "itemPrice": "1990",
+      "reviewAverage": "4.12",
+      "reviewCount": 53468,
+      "itemUrl": "https://item.rakuten.co.jp/darkangel/pa2010-2536/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "katumeshitei:10000059",
+      "rank": 20,
+      "itemName": "【霜降り特上ローススライス】A5限定 黒毛和牛 すき焼き肉 最高ランク サーロイン リブロース500g 1kg 1.5kg お歳暮 御歳暮 お肉ギフト 牛肉 すきやき 御中元 お中元 お年賀 贈り物 しゃぶしゃぶ 肉 誕生日 プレゼント お祝い 内祝い",
+      "itemPrice": "6980",
+      "reviewAverage": "4.78",
+      "reviewCount": 3067,
+      "itemUrl": "https://item.rakuten.co.jp/katumeshitei/10000059/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "hisamatsu:10000014",
+      "rank": 19,
+      "itemName": "【年内出荷】おせち 博多久松 2027 4?5人前 おせち料理 おせちランキング 累計313週以上1位達成和洋折衷本格料亭おせち『博多』≪3段重・おせち全50品・4?5人前≫【送料無料】特典 4人前 5人前",
+      "itemPrice": "17700",
+      "reviewAverage": "4.45",
+      "reviewCount": 22994,
+      "itemUrl": "https://item.rakuten.co.jp/hisamatsu/2009hakata/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "book:22197948",
+      "rank": 18,
+      "itemName": "【先着特典+同時購入特典】Love Is Blind (初回盤1(Blu-ray)＋初回盤2(Blu-ray)＋通常盤＋完全盤セット)(ステッカーシート+ステッカーセット+CARD PACK【EDITION2】+スクラッチカード+366日 カレンダー) [ なにわ男子 ]",
+      "itemPrice": "6534",
+      "reviewAverage": "0.0",
+      "reviewCount": 0,
+      "itemUrl": "https://item.rakuten.co.jp/book/18950055/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "auc-tropical-garden:10009127",
+      "rank": 17,
+      "itemName": "お正月福袋 金・銀 選べる12コース 多肉植物 福袋 アエオニウム エケベリア メセン 植木鉢 おまかせセット トロピカルガーデン",
+      "itemPrice": "5500",
+      "reviewAverage": "4.82",
+      "reviewCount": 322,
+      "itemUrl": "https://item.rakuten.co.jp/auc-tropical-garden/2026031300/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "candymagic:10000575",
+      "rank": 16,
+      "itemName": "カラコン ワンデー【もれなく1箱無料】1箱あたり1,144円 ReVIA 1day COLOR 1箱 10枚 入/3箱合計 30枚入り カラー コンタクト コンタクトレンズ ワンデー レヴィア ナチュラル 自然 人気 ブラウン 度あり 度なし キャンマジ公式 2箱購入で＋1箱無料 送料無料 ネコポス",
+      "itemPrice": "3432",
+      "reviewAverage": "4.73",
+      "reviewCount": 31508,
+      "itemUrl": "https://item.rakuten.co.jp/candymagic/rv-100/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kouragumi:10000441",
+      "rank": 15,
+      "itemName": "年内間に合う！12/30/14時まで★送料無料12,999円～メガ盛り3kgボイルずわいがに足（約14肩）※大型サイズ総重量2.5kg（約8肩）も選択可能※若干の足折れあり カニ かに お歳暮 ギフト プレゼント【P】",
+      "itemPrice": "12999",
+      "reviewAverage": "4.09",
+      "reviewCount": 5114,
+      "itemUrl": "https://item.rakuten.co.jp/kouragumi/100075/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "sfd-ymt:10000345",
+      "rank": 14,
+      "itemName": "＼年内配送まだ間に合う／【楽天総合1位】特大タラバ蟹1kg 2kg 3kg 5kg 独自のワンフローズン 超特大プレミアムサイズ3kg/5kg 年末配送の追加料金なし カニ タラバガニ たらば かに たらば蟹 たらばかに 贈答 ギフト お中元 敬老の日 お歳暮 年末年始 お年賀 新年 祝い",
+      "itemPrice": "12800",
+      "reviewAverage": "4.24",
+      "reviewCount": 24447,
+      "itemUrl": "https://item.rakuten.co.jp/sfd-ymt/869808/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "teamo:10001200",
+      "rank": 13,
+      "itemName": "コンタクトレンズ ワンデー ティアモ 30枚入 90枚入 【2箱4箱】 選べる含水率 近視 遠視 TeAmo CLEAR 1DAY 低含水 高含水 ティアモ クリア ワンデー まとめ買い 1箱30枚 1箱90枚 ソフトコンタクト 近視用 遠視用 1日使い捨て 1day 度あり UVカット 送料無料 【最安値に挑戦】",
+      "itemPrice": "1986",
+      "reviewAverage": "4.56",
+      "reviewCount": 15432,
+      "itemUrl": "https://item.rakuten.co.jp/teamo/pure_clear_1/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kanidokoro:10000895",
+      "rank": 12,
+      "itemName": "年末年始お届けOK★実質1個タダッ※総量3.6kg購入で★最大超特大10L生ずわい半むき身満足セット選べる最大総量約7.2kg［ 剥き身 生ずわい 生ズワイ 生ずわい蟹 生ズワイ蟹 ずわい蟹 お歳暮］",
+      "itemPrice": "8800",
+      "reviewAverage": "4.3",
+      "reviewCount": 1762,
+      "itemUrl": "https://item.rakuten.co.jp/kanidokoro/343/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "red-jpn:10000086",
+      "rank": 11,
+      "itemName": "【今だけ特別価格！半額福袋】ReD リカバリーウェア 福袋 2027 選べる福袋 6点セット メンズ レディース ぐっすりパジャマ 上下セット ベーシックパジャマ上下2セット＋インナー長袖2枚 リカバリー ブランド 血行促進 疲労回復 男性 女性 一般医療機器 50%OFF",
+      "itemPrice": "20000",
+      "reviewAverage": "4.86",
+      "reviewCount": 7,
+      "itemUrl": "https://item.rakuten.co.jp/red-jpn/2012510102/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kouragumi:10000207",
+      "rank": 10,
+      "itemName": "年内間に合う！12/30/14時まで★店長大暴走★送料無料4,999円！北海道産の【訳あり】割れ/不揃い/小サイズ 生ほたて貝柱どっさり1kg 帆立 ホタテ ほたて【P】",
+      "itemPrice": "4999",
+      "reviewAverage": "4.55",
+      "reviewCount": 15556,
+      "itemUrl": "https://item.rakuten.co.jp/kouragumi/200240/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "morigen:10000010",
+      "rank": 9,
+      "itemName": "かに ポーション 500g 1kg 1.5kg 2kg 3kg ずわい蟹 ポーション ズワイガニ ポーション 太脚100% プレミアム フルポーション 生ズワイガニ 刺身用 生食用 カニ むき身 かにしゃぶ お歳暮 ギフト 【12月29日正午迄のご注文は12月31日(木)当日までにお届け！※一部地域を除く】",
+      "itemPrice": "6480",
+      "reviewAverage": "4.51",
+      "reviewCount": 5070,
+      "itemUrl": "https://item.rakuten.co.jp/morigen/zuwai-02/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "emedama:11280157",
+      "rank": 8,
+      "itemName": "キヤノン PowerShot G7 X Mark III シルバー Canon キャノン コンパクトデジタルカメラ パワーショット 高級コンデジ 高画質 動画撮影 VLOG スナップ 撮影",
+      "itemPrice": "143000",
+      "reviewAverage": "5.0",
+      "reviewCount": 1,
+      "itemUrl": "https://item.rakuten.co.jp/emedama/4549292137804/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "hisamatsu:10000687",
+      "rank": 7,
+      "itemName": "【年内出荷】2027 おせち 福袋 博多久松 新年会 成人式 お祝い 食品ロス フードロス オードブル 期間限定 数量限定 食品 グルメ おつまみ 新春セール 初売 初売り 歳末セール 年末セール",
+      "itemPrice": "13500",
+      "reviewAverage": "4.48",
+      "reviewCount": 648,
+      "itemUrl": "https://item.rakuten.co.jp/hisamatsu/fuku-osechi/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "emedama:11280156",
+      "rank": 6,
+      "itemName": "キヤノン PowerShot G7 X Mark III ブラック Canon キャノン コンパクトデジタルカメラ パワーショット 高級コンデジ 高画質 動画撮影 VLOG スナップ 撮影",
+      "itemPrice": "143000",
+      "reviewAverage": "5.0",
+      "reviewCount": 5,
+      "itemUrl": "https://item.rakuten.co.jp/emedama/4549292137743/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "mochikichi:10000225",
+      "rank": 5,
+      "itemName": "（※期日指定不可）もち吉 【送料無料】 福袋「華」",
+      "itemPrice": "4200",
+      "reviewAverage": "4.49",
+      "reviewCount": 985,
+      "itemUrl": "https://item.rakuten.co.jp/mochikichi/04993/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "book:22207797",
+      "rank": 4,
+      "itemName": "【楽天ブックス限定特典】山中柔太朗カレンダー2027.4-2028.3　通常版(ビジュアルカード／1種) [ 山中柔太朗 ]",
+      "itemPrice": "2750",
+      "reviewAverage": "0.0",
+      "reviewCount": 0,
+      "itemUrl": "https://item.rakuten.co.jp/book/18958551/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "masuyone:10000016",
+      "rank": 3,
+      "itemName": "年内発送 間に合う★お急ぎ下さい！Wクーポンで8810円〜送料無料＼2026年一番売れたカニ／選べる カニ 福袋 最大3kg メガ盛元祖カット済生本ずわい蟹 生棒ポーション カニ足3kg カニ刺し むき身 ズワイガニ カニしゃぶ お歳暮 御年賀 ギフト 年内配送まだ間に合う 年内お届け",
+      "itemPrice": "14960",
+      "reviewAverage": "4.32",
+      "reviewCount": 47057,
+      "itemUrl": "https://item.rakuten.co.jp/masuyone/130007/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kouragumi:10000367",
+      "rank": 2,
+      "itemName": "年内間に合う！12/30/14時まで★3箱で1箱タダ★5,700円OFFクーポンで総重量2.4kg送料無料11,400円！楽天年間ランキング5年連続1位！お刺身OK！カット生ずわい蟹600g/総重量800g かにカニ お歳暮 【P】",
+      "itemPrice": "5700",
+      "reviewAverage": "4.36",
+      "reviewCount": 22463,
+      "itemUrl": "https://item.rakuten.co.jp/kouragumi/100005/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "mochikichi:10000918",
+      "rank": 1,
+      "itemName": "（※期日指定不可）もち吉 【送料無料】【通販限定】壱万円 金の福袋",
+      "itemPrice": "10800",
+      "reviewAverage": "4.39",
+      "reviewCount": 148,
+      "itemUrl": "https://item.rakuten.co.jp/mochikichi/04951/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    }
+  ]
+}
