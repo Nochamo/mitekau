@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "source": "Rakuten Ichiba Item Ranking API 2022-06-01",
+  "fetchedAt": "2027-01-02T15:15:38.151295+00:00",
+  "lastBuildDate": "Sat, 02 Jan 2027 00:00:00 +0900",
+  "count": 29,
+  "items": [
+    {
+      "itemCode": "book:21940603",
+      "rank": 30,
+      "itemName": "スプラトゥーン レイダース",
+      "itemPrice": "5236",
+      "reviewAverage": "4.73",
+      "reviewCount": 67,
+      "itemUrl": "https://item.rakuten.co.jp/book/18612000/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "z-mall:10053900",
+      "rank": 29,
+      "itemName": "【元日正午～新セット追加★】北欧の福びらき 福袋 中身が見える 2027 新春 北欧福袋 食器 アラビア イッタラ 選べる 食器セット 北欧食器 アラビア福袋 イッタラ福袋 iittala ARABIA プレート お皿 ボウル マグカップ パラティッシ スンヌンタイ ティーマ カステヘルミ",
+      "itemPrice": "13800",
+      "reviewAverage": "4.72",
+      "reviewCount": 1021,
+      "itemUrl": "https://item.rakuten.co.jp/z-mall/9019-0009/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "kawasui:10002026",
+      "rank": 28,
+      "itemName": "＼先着2027名 開運うなぎくじ付き★新春福袋／ うなぎ 国産 かわすい 福袋 冷凍 うなぎ蒲焼き 【うなぎ屋かわすい】 ウナギ 鰻 蒲焼き ひつまぶし 土用丑の日 土用丑 グルメ 食べ物 誕生日プレゼント 詰め合わせ 福袋セット セール 人気 豪華 初売り ギフト 福袋 2027 食品",
+      "itemPrice": "4980",
+      "reviewAverage": "4.84",
+      "reviewCount": 321,
+      "itemUrl": "https://item.rakuten.co.jp/kawasui/10002026/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "33taiyo:10000020",
+      "rank": 27,
+      "itemName": "【LINE500円OFFクーポン！+30日間トライアル】 ヒツジのいらない枕 枕 枕カバー 付ギフト クリスマス プレゼント 実用的 健康グッズ 誕生日 ギフト 洗える 通気性 寝用枕 うつぶせ寝 横向き まくら 人気 男性 女性 クリスマス遅れてごめんね 彼氏 彼女",
+      "itemPrice": "15800",
+      "reviewAverage": "4.51",
+      "reviewCount": 8105,
+      "itemUrl": "https://item.rakuten.co.jp/33taiyo/hitsuji/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "ho-br:10002231",
+      "rank": 26,
+      "itemName": "【最大8,920円off】 VIAGE×サンリオキャラクターズ 楽天限定 数量限定 累計1,200万枚突破 公式 【2枚・3枚・5枚セット】 カラーお任せ選べる福袋 VIAGE ビューティ アップ ナイトブラ バストアップ ブラジャー ヴィアージュ ビアージュ バストケア 夜用 補正 補正下着",
+      "itemPrice": "4980",
+      "reviewAverage": "4.42",
+      "reviewCount": 731,
+      "itemUrl": "https://item.rakuten.co.jp/ho-br/raku-vbra-hukubukuro/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "sawaicoffee-tea:10004962",
+      "rank": 25,
+      "itemName": "＼三が日 エントリー＆買いまわり最大P10倍／ 初売り 福袋 2027 澤井珈琲｜鮮度抜群 ドリップコーヒー 280杯 送料無料 コーヒー 福袋 ドリップバッグ 10種280杯分 おせち福袋 大容量 個包装 飲み比べ セット ブラジル グアテマラ 中煎り～深煎り エチオピア 【RD】【TS】",
+      "itemPrice": "10000",
+      "reviewAverage": "4.85",
+      "reviewCount": 306,
+      "itemUrl": "https://item.rakuten.co.jp/sawaicoffee-tea/osechi-500set/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "monmarche:10000817",
+      "rank": 24,
+      "itemName": "福袋 2027 食品 野菜をMOTTO 福箱 スープ 32個+おまけ付 おまかせ 食べ比べ バラエティー ｜ カップ の まま レンジ で 1分 国産野菜 贅沢 具だくさん ｜ 常温 長期保存 ストック カップスープ 詰め合わせ 簡単",
+      "itemPrice": "15800",
+      "reviewAverage": "4.53",
+      "reviewCount": 460,
+      "itemUrl": "https://item.rakuten.co.jp/monmarche/yrsv-32vf/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "lindt-chocolate:10002187",
+      "rank": 23,
+      "itemName": "【1/1 8:00発売開始】リンツ ニューイヤーラッキーバッグ 2027 5,480円【送料込】",
+      "itemPrice": "5480",
+      "reviewAverage": "4.66",
+      "reviewCount": 29,
+      "itemUrl": "https://item.rakuten.co.jp/lindt-chocolate/9701934/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "book:21617106",
+      "rank": 22,
+      "itemName": "Nintendo Switch 2（日本語・国内専用）",
+      "itemPrice": "59979",
+      "reviewAverage": "4.72",
+      "reviewCount": 620,
+      "itemUrl": "https://item.rakuten.co.jp/book/18210481/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "tsurunishi:10001254",
+      "rank": 21,
+      "itemName": "【年末年始限定】クーポン利用で9,720円→4,400円！12/30 10:00～1/3 23:59まで！【公式】オルナオーガニック 選べる福袋 4点セット シャンプー & トリートメント / ヘアオイル / リペアトリートメント / ヘアミルク / ヘアウォーター / ヘアバーム 福袋 2027年",
+      "itemPrice": "9720",
+      "reviewAverage": "4.63",
+      "reviewCount": 167,
+      "itemUrl": "https://item.rakuten.co.jp/tsurunishi/manual-fukubukuro-4/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "auc-assy-underwear:10004439",
+      "rank": 20,
+      "itemName": "【2027】EGDE≪ 2027 LUCKY BAG アンダーウェアetc 5点セット 福袋",
+      "itemPrice": "9900",
+      "reviewAverage": "0.0",
+      "reviewCount": 0,
+      "itemUrl": "https://item.rakuten.co.jp/auc-assy-underwear/lucky2027/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "netbaby:10028506",
+      "rank": 19,
+      "itemName": "【1種類を選べる】マミーポコパンツ 大きめで長〜く使える オムツ M L BIG(3個)【マミーポコパンツ】",
+      "itemPrice": "5577",
+      "reviewAverage": "4.79",
+      "reviewCount": 9183,
+      "itemUrl": "https://item.rakuten.co.jp/netbaby/404272/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "pricon:10003151",
+      "rank": 18,
+      "itemName": "コンタクトレンズ ワンデー コンタクト ｜ ワンデーアキュビュー オアシス 90枚パック 2箱セット 1日使い捨て コンタクト （コンタクト ワンデー / アキュビュー / オアシス / ジョンソン&ジョンソン / クリアレンズ 1day）",
+      "itemPrice": "14790",
+      "reviewAverage": "4.75",
+      "reviewCount": 961,
+      "itemUrl": "https://item.rakuten.co.jp/pricon/k_jj_oa90z0_02_h/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "teamo:10001200",
+      "rank": 17,
+      "itemName": "コンタクトレンズ ワンデー ティアモ 30枚入 90枚入 【2箱4箱】 選べる含水率 近視 遠視 TeAmo CLEAR 1DAY 低含水 高含水 ティアモ クリア ワンデー まとめ買い 1箱30枚 1箱90枚 ソフトコンタクト 近視用 遠視用 1日使い捨て 1day 度あり UVカット 送料無料 【最安値に挑戦】",
+      "itemPrice": "1986",
+      "reviewAverage": "4.56",
+      "reviewCount": 15446,
+      "itemUrl": "https://item.rakuten.co.jp/teamo/pure_clear_1/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "cerestshop:10011151",
+      "rank": 16,
+      "itemName": "選べる リンツ リンドール 9種50粒アソート 1種50粒単品セット 超大容量セット！ オリジナルセット 個包装 詰め合わせ 625g【送料無料】 [メール便］[並行輸入品]［予約販売：1月6日～1月16日の間に出荷］[L][ch97]",
+      "itemPrice": "3450",
+      "reviewAverage": "4.62",
+      "reviewCount": 891,
+      "itemUrl": "https://item.rakuten.co.jp/cerestshop/44160-1/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "lindt-chocolate:10002186",
+      "rank": 15,
+      "itemName": "【1/1 8:00発売開始】リンツ ニューイヤーラッキーバッグ 2027 15,000円【送料込】",
+      "itemPrice": "15000",
+      "reviewAverage": "4.41",
+      "reviewCount": 49,
+      "itemUrl": "https://item.rakuten.co.jp/lindt-chocolate/9701936/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "scope:10005932",
+      "rank": 14,
+      "itemName": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+      "itemPrice": "1900",
+      "reviewAverage": "4.73",
+      "reviewCount": 8494,
+      "itemUrl": "https://item.rakuten.co.jp/scope/gj-410400/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "t-interior:10000256",
+      "rank": 13,
+      "itemName": "[先着2027名]27%OFFクーポン1/1 0時～ NERUS ふわとろ毛布 Air AirPremium 【正規品】 毛布 ブランケット もこもこ毛布 モコモコ とろとろ ふわふわ シングル セミダブル ダブル ハーフ ふわもこ ふわとろ ポコポコ ひざ掛け 6層 厚手 秋冬 Branchpoint",
+      "itemPrice": "2980",
+      "reviewAverage": "4.72",
+      "reviewCount": 5734,
+      "itemUrl": "https://item.rakuten.co.jp/t-interior/htc50/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "dongkook:10000452",
+      "rank": 11,
+      "itemName": "★1/1推選プレゼントあり＼53%OFF+ショップクーポンで4690円／【楽天限定福袋】ROOMコラボ「sonoca × セン24コラボ」先着GIFT追加｜マデカクリームタイムリバース｜インバブルセラム｜トーニングエッセンストリートメント｜マデカメラキャプチャーアンプルパッド",
+      "itemPrice": "4840",
+      "reviewAverage": "5.0",
+      "reviewCount": 7,
+      "itemUrl": "https://item.rakuten.co.jp/dongkook/sonocacollabo/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "shuuemura:10000018",
+      "rank": 10,
+      "itemName": "【ポイント10倍 1/1 0:00～1/8 09:59まで】アルティム8∞ ベストセラーキット / ブライト クレンジングオイル キット | シュウウエムラクレンジング クレンジング 楽天市場店限定 洗顔 メイク落とし 毛穴 洗顔料 スキンケア 美容 化粧落とし 送料無料 楽天ベストコスメ",
+      "itemPrice": "13200",
+      "reviewAverage": "4.84",
+      "reviewCount": 37135,
+      "itemUrl": "https://item.rakuten.co.jp/shuuemura/shu30001jp/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "norganic:10000076",
+      "rank": 9,
+      "itemName": "＼初売り 福袋！年末年始クーポン／N organic Basic 福袋2027 41%OFF 豪華10点セット 数量限定 [ 化粧水 乳液 クレンジング 美容液 スキンケア セット 福袋 ギフト 大容量 nオーガニック エヌオーガニック ]",
+      "itemPrice": "11000",
+      "reviewAverage": "4.41",
+      "reviewCount": 3153,
+      "itemUrl": "https://item.rakuten.co.jp/norganic/nr-luckybag2022/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "lindt-chocolate:10002185",
+      "rank": 8,
+      "itemName": "【1/1 8:00発売開始】リンツ ニューイヤーラッキーバッグ 2027 10,000円【送料込】",
+      "itemPrice": "10000",
+      "reviewAverage": "4.74",
+      "reviewCount": 31,
+      "itemUrl": "https://item.rakuten.co.jp/lindt-chocolate/9701935/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "irisplaza-r:10170526",
+      "rank": 7,
+      "itemName": "＼1袋1,960円〜！／【令和8年産100％使用】白米 無洗米 和の輝き ブレンド米 10kg (5kg×2袋) 15kg (5kg×3袋) 密封新鮮パック 脱酸素剤入り 米 お米 国産 10キロ 15キロ 低温製法米 送料無料 アイリスオーヤマ",
+      "itemPrice": "3980",
+      "reviewAverage": "4.73",
+      "reviewCount": 10729,
+      "itemUrl": "https://item.rakuten.co.jp/irisplaza-r/113800/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "red-jpn:10000086",
+      "rank": 6,
+      "itemName": "【今だけ特別価格！半額福袋】ReD リカバリーウェア 福袋 2027 選べる福袋 6点セット メンズ レディース ぐっすりパジャマ 上下セット ベーシックパジャマ上下2セット＋インナー長袖2枚 リカバリー ブランド 血行促進 疲労回復 男性 女性 一般医療機器 50%OFF",
+      "itemPrice": "20000",
+      "reviewAverage": "4.47",
+      "reviewCount": 53,
+      "itemUrl": "https://item.rakuten.co.jp/red-jpn/2012510102/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "brandshiseido:10000150",
+      "rank": 5,
+      "itemName": "【SHISEIDO 公式】＜楽天限定＞ ベースメイクキット 特製ミラー＆素肌美サンプル付き | SHISEIDO 資生堂 シセイドウ | ファンデーション プライマー ブラシ 筆 ご褒美 メイクセット 初売り 新年 ニューイヤー 福袋",
+      "itemPrice": "15400",
+      "reviewAverage": "4.56",
+      "reviewCount": 18,
+      "itemUrl": "https://item.rakuten.co.jp/brandshiseido/set_smu0005/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "apr-japan:10001032",
+      "rank": 4,
+      "itemName": "＼最大80％★現品3点+おまけ1点／【公式】肌悩みで選ぶ福袋（福袋 アゼライン酸 ナイアシンアミド 美容液 スキンケアセット アゼライン ヒアルロン酸 シカ コラーゲン PDRN）",
+      "itemPrice": "2027",
+      "reviewAverage": "4.39",
+      "reviewCount": 357,
+      "itemUrl": "https://item.rakuten.co.jp/apr-japan/fukubukuro/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "bradelisny:10005094",
+      "rank": 3,
+      "itemName": "【1/4（月）～順次発送予定】【数量限定 福袋】ブラデリス 2027年福袋 おまかせ9点＋エコバッグ｜ BRADELIS NEWYORK ブラデリスニューヨーク 激安セール SALE セット 下着 ブラ ブラジャー ショーツ 上下 ノンワイヤー レディース 大きいサイズ",
+      "itemPrice": "11000",
+      "reviewAverage": "0.0",
+      "reviewCount": 0,
+      "itemUrl": "https://item.rakuten.co.jp/bradelisny/fb270002/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "shuuemura:10000834",
+      "rank": 2,
+      "itemName": "【Happy Bag 2027｜公式】数量限定！アルティム8∞ メイクアップ キット / 450ml / shu uemura シュウウエムラ クレンジングオイル 正規品 送料無料 シュウ 公式 公式ショップ ダブル洗顔不要/ デパコス",
+      "itemPrice": "15950",
+      "reviewAverage": "4.9",
+      "reviewCount": 137,
+      "itemUrl": "https://item.rakuten.co.jp/shuuemura/shu10243/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    },
+    {
+      "itemCode": "zoff:10004562",
+      "rank": 1,
+      "itemName": "|【Zoff 福袋2027 】〈27年1月中旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+      "itemPrice": "6600",
+      "reviewAverage": "4.24",
+      "reviewCount": 1242,
+      "itemUrl": "https://item.rakuten.co.jp/zoff/lucky_bag_ec/?rafcid=wsc_i_ra_bb670f34-102e-4448-b26c-65c82af0f897",
+      "affiliateUrl": ""
+    }
+  ]
+}
